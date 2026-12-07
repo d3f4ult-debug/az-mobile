@@ -141,10 +141,14 @@ export function Footer() {
               Ish vaqti: Har kuni 09:00 dan 21:00 gacha
             </p>
             <p className="text-sm text-white font-medium mt-2">
-              +998 (90) 000-00-00
+              <a href="tel:+998336010000" className="hover:underline">
+                +998 (33) 601-00-00
+              </a>
             </p>
-            <p className="text-xs text-neutral-500 mt-1">
-              support@azmobile.uz
+            <p className="text-xs text-neutral-400 mt-1">
+              <a href="mailto:Leonking0007@gmail.com" className="hover:text-white transition-colors">
+                Leonking0007@gmail.com
+              </a>
             </p>
           </div>
         </div>

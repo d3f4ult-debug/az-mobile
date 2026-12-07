@@ -6,7 +6,11 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "dev:storefront": "npm --prefix storefront run dev",
+    "dev:admin": "npm --prefix admin run dev -- -p 3001",
+    "build:storefront": "npm --prefix storefront run build",
+    "build:admin": "npm --prefix admin run build"
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.2.0",
