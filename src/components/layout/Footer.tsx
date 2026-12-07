@@ -109,26 +109,26 @@ export function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h4 className="text-xs font-semibold uppercase tracking-wider text-white mb-4">Boshqaruv</h4>
+            <h4 className="text-xs font-semibold uppercase tracking-wider text-white mb-4">Xizmatlar</h4>
             <ul className="space-y-2.5 text-sm text-neutral-400">
               <li>
-                <Link href="/admin" className="hover:text-white transition-colors">
-                  Admin boshqaruv paneli
+                <Link href="/products" className="hover:text-white transition-colors">
+                  Barcha qurilmalar
                 </Link>
               </li>
               <li>
-                <Link href="/admin/products" className="hover:text-white transition-colors">
-                  Ombor qoldiqlari
+                <Link href="/products?category=Phones" className="hover:text-white transition-colors">
+                  Yangi smartfonlar
                 </Link>
               </li>
               <li>
-                <Link href="/admin/orders" className="hover:text-white transition-colors">
-                  Buyurtmalar va jo&apos;natmalar
+                <Link href="/products?category=Tablets" className="hover:text-white transition-colors">
+                  Planshetlar
                 </Link>
               </li>
               <li>
-                <Link href="/admin/customers" className="hover:text-white transition-colors">
-                  Mijozlar bazasi
+                <Link href="/products?category=Accessories" className="hover:text-white transition-colors">
+                  Aksessuarlar
                 </Link>
               </li>
             </ul>

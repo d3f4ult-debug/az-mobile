@@ -14,7 +14,6 @@ import {
   Tablet,
   Headphones,
   SlidersHorizontal,
-  ShieldCheck,
   TrendingUp,
 } from 'lucide-react';
 
@@ -174,16 +173,6 @@ export function Navbar() {
               <Search className="w-5 h-5" />
             </button>
 
-            {/* Admin Portal Shortcut */}
-            <Link
-              href="/admin"
-              className="hidden lg:inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-neutral-700 hover:text-neutral-950 bg-neutral-100/80 hover:bg-neutral-200/80 rounded-full transition-colors"
-              title="Admin boshqaruv paneli"
-            >
-              <ShieldCheck className="w-3.5 h-3.5 text-neutral-600" />
-              <span>Admin Panel</span>
-            </Link>
-
             {/* Cart Icon & Slide-out Trigger */}
             <button
               onClick={openCart}
@@ -244,17 +233,6 @@ export function Navbar() {
                 </Link>
               );
             })}
-          </div>
-
-          <div className="pt-3 border-t border-neutral-100">
-            <Link
-              href="/admin"
-              onClick={() => setIsMobileMenuOpen(false)}
-              className="flex items-center gap-2.5 px-3 py-2 text-xs font-semibold text-neutral-600 hover:text-neutral-900 bg-neutral-50 rounded-xl"
-            >
-              <ShieldCheck className="w-4 h-4 text-neutral-500" />
-              <span>Admin boshqaruv paneli</span>
-            </Link>
           </div>
         </div>
       )}
